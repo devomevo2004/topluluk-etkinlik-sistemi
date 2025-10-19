@@ -1,0 +1,9 @@
+# wrangler.toml dosyası
+
+name = "topluluk-etkinlik-sistemi"
+compatibility_date = "2024-01-01" # Tarihi güncel tutabilirsiniz
+
+[[d1_databases]]
+binding = "DB" # Kod içinde veritabanına bu isimle erişeceğiz
+database_name = "topluluk-veritabani" # 3. adımdaki çıktıdan alınacak
+database_id = "05b30315-a122-411d-ad01-21253999a2da" # 3. adımdaki çıktıdan alınacak
